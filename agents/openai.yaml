@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reeden"
+  short_description: "Use Reeden local library exports and sync data"
+  default_prompt: "Use $reeden to summarize my Reeden library, notes, or reading statistics from local exports."
